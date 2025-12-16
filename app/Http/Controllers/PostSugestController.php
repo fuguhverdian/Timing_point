@@ -16,7 +16,6 @@ class PostSugestController extends Controller
             'Pesan'=> 'required'
         ]);
 
-
         Post_sugetion::create($validatedSugets);
         return redirect('/')->with('success','keren');
     }
